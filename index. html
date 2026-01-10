@@ -2,137 +2,77 @@
 <html lang="ur">
 <head>
     <meta charset="UTF-8">
+    <title>آن لائن قرآن اکیڈمی</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Online Quran Academy</title>
-
     <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: #f5f5f5;
-            direction: rtl;
+        body{
+            font-family: Noto Nastaliq Urdu, Arial, sans-serif;
+            background:#f2f2f2;
+            margin:0;
+            padding:0;
+            text-align:center;
         }
-
-        header {
-            background: #0a6e4e;
-            color: white;
-            padding: 20px;
-            text-align: center;
+        h1{
+            background:#0a7c4a;
+            color:white;
+            padding:15px;
+            margin:0;
         }
-
-        nav {
-            background: #054d36;
-            padding: 10px;
-            text-align: center;
+        .container{
+            padding:15px;
         }
-
-        nav a {
-            color: white;
-            margin: 10px;
-            text-decoration: none;
-            font-weight: bold;
+        a{
+            display:block;
+            background:white;
+            margin:8px 0;
+            padding:12px;
+            text-decoration:none;
+            color:#0a7c4a;
+            border-radius:8px;
+            font-size:18px;
+            box-shadow:0 2px 5px rgba(0,0,0,0.1);
         }
-
-        nav a:hover {
-            text-decoration: underline;
-        }
-
-        .container {
-            padding: 20px;
-        }
-
-        .box {
-            background: white;
-            padding: 20px;
-            margin-bottom: 20px;
-            border-radius: 8px;
-        }
-
-        h2 {
-            color: #0a6e4e;
-        }
-
-        footer {
-            background: #0a6e4e;
-            color: white;
-            text-align: center;
-            padding: 15px;
-        }
-
-        .btn {
-            display: inline-block;
-            background: #0a6e4e;
-            color: white;
-            padding: 10px 15px;
-            text-decoration: none;
-            border-radius: 5px;
-            margin-top: 10px;
-        }
-
-        .btn:hover {
-            background: #054d36;
+        a:hover{
+            background:#e6f5ef;
         }
     </style>
 </head>
-
 <body>
 
-<header>
-    <h1>Online Quran Academy</h1>
-    <p>آن لائن قرآن مجید سیکھنے کا بہترین ادارہ</p>
-</header>
-
-<nav>
-    <a href="#home">ہوم</a>
-    <a href="#about">ہمارے بارے میں</a>
-    <a href="#courses">کورسز</a>
-    <a href="#contact">رابطہ</a>
-</nav>
+<h1>آن لائن قرآن اکیڈمی</h1>
 
 <div class="container">
-
-    <div class="box" id="home">
-        <h2>خوش آمدید</h2>
-        <p>
-            Online Quran Academy میں آپ اور آپ کے بچوں کو
-            قرآن مجید ناظرہ، تجوید، حفظ اور آسان نماز
-            آن لائن سکھائی جاتی ہے۔
-        </p>
-    </div>
-
-    <div class="box" id="about">
-        <h2>ہمارے بارے میں</h2>
-        <p>
-            ہم تجربہ کار اساتذہ کے ذریعے
-            دنیا بھر میں آن لائن قرآن کی تعلیم فراہم کرتے ہیں۔
-            مرد و خواتین کے لیے الگ اساتذہ کا انتظام ہے۔
-        </p>
-    </div>
-
-    <div class="box" id="courses">
-        <h2>ہمارے کورسز</h2>
-        <ul>
-            <li>نورانی قاعدہ</li>
-            <li>قرآن مجید ناظرہ</li>
-            <li>تجوید کے ساتھ قرآن</li>
-            <li>حفظ القرآن</li>
-            <li>آسان نماز</li>
-        </ul>
-
-        <a class="btn" href="#">قرآن PDF ڈاؤن لوڈ</a>
-    </div>
-
-    <div class="box" id="contact">
-        <h2>رابطہ کریں</h2>
-        <p>📞 WhatsApp:+923128248046</p>
-        <p>📧 Email: asifsikandar9@gmail.com</p>
-    </div>
-
+    <a href="juz01.pdf">جز 01</a>
+    <a href="juz02.pdf">جز 02</a>
+    <a href="juz03.pdf">جز 03</a>
+    <a href="juz04.pdf">جز 04</a>
+    <a href="juz05.pdf">جز 05</a>
+    <a href="juz06.pdf">جز 06</a>
+    <a href="juz07.pdf">جز 07</a>
+    <a href="juz08.pdf">جز 08</a>
+    <a href="juz09.pdf">جز 09</a>
+    <a href="juz10.pdf">جز 10</a>
+    <a href="juz11.pdf">جز 11</a>
+    <a href="juz12.pdf">جز 12</a>
+    <a href="juz13.pdf">جز 13</a>
+    <a href="juz14.pdf">جز 14</a>
+    <a href="juz15.pdf">جز 15</a>
+    <a href="juz16.pdf">جز 16</a>
+    <a href="juz17.pdf">جز 17</a>
+    <a href="juz18.pdf">جز 18</a>
+    <a href="juz19.pdf">جز 19</a>
+    <a href="juz20.pdf">جز 20</a>
+    <a href="juz21.pdf">جز 21</a>
+    <a href="juz22.pdf">جز 22</a>
+    <a href="juz23.pdf">جز 23</a>
+    <a href="juz24.pdf">جز 24</a>
+    <a href="juz25.pdf">جز 25</a>
+    <a href="juz26.pdf">جز 26</a>
+    <a href="juz27.pdf">جز 27</a>
+    <a href="juz28.pdf">جز 28</a>
+    <a href="juz29.pdf">جز 29</a>
+    <a href="juz30.pdf">جز 30</a>
 </div>
 
-<footer>
-    <p>© 2026 Online Quran Academy | All Rights Reserved</p>
-</footer>
-
 </body>
-</
+</html>
